@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Study Planner">
+  <rect width="64" height="64" rx="16" fill="#0F766E" />
+  <path
+    d="M17 19h11.5c3.6 0 5.5 1.9 5.5 5.5V45c0-2.8-1.9-4.5-5.5-4.5H17V19Z"
+    fill="#F6F5F1"
+  />
+  <path
+    d="M47 19H35.5c-3.6 0-5.5 1.9-5.5 5.5V45c0-2.8 1.9-4.5 5.5-4.5H47V19Z"
+    fill="#F6F5F1"
+    opacity="0.62"
+  />
+</svg>
