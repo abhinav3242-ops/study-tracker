@@ -1,5 +1,7 @@
 # Study Planner
 
+**Live site: [study-task-tracker-ten.vercel.app](https://study-task-tracker-ten.vercel.app)**
+
 A calm, responsive study planner for keeping tasks, subjects and deadlines in
 one place. It is a beginner-friendly learning project built with React and
 Vite, with all data saved locally in the browser.
