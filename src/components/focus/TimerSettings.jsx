@@ -104,9 +104,11 @@ export default function TimerSettings({ preferences, setPreference }) {
           <button type="submit" className="button button--secondary">
             Save durations
           </button>
-          <p className="focus-settings__note" role="status">
-            {saved ? 'Saved for this browser.' : 'Changes apply to new sessions.'}
-          </p>
+          {saved && (
+            <p className="focus-settings__note" role="status">
+              Saved for this browser.
+            </p>
+          )}
         </div>
       </form>
     </section>

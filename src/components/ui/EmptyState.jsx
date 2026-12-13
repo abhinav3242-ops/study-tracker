@@ -1,6 +1,6 @@
 export default function EmptyState({
   icon: Icon,
-  label = 'Coming soon',
+  label,
   title,
   description,
   children,
@@ -10,7 +10,7 @@ export default function EmptyState({
       <div className="empty-state__copy">
         <p className="empty-state__label">{label}</p>
         <h2>{title}</h2>
-        <p>{description}</p>
+        {description && <p>{description}</p>}
         {children}
       </div>
 

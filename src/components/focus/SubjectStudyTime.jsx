@@ -21,12 +21,7 @@ export default function SubjectStudyTime({ rows }) {
         <p className="focus-panel__hint">Completed sessions</p>
       </header>
 
-      {rows.length === 0 ? (
-        <p className="focus-panel__empty">
-          No study time recorded yet. Your first finished focus session will
-          show up here.
-        </p>
-      ) : (
+      {rows.length === 0 ? null : (
         <ul className="study-subject-list">
           {rows.map((row) => (
             <li className="study-subject" key={row.id}>

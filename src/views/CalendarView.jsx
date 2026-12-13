@@ -284,9 +284,7 @@ export default function CalendarView({
               {unscheduledTasks.length}
             </span>
           </h2>
-          <p className="calendar-unscheduled__hint">
-            Tasks without a due date. Edit one to give it a day.
-          </p>
+
         </header>
 
         {unscheduledTasks.length > 0 ? (

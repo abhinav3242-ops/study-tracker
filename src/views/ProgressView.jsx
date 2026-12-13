@@ -52,9 +52,10 @@ export default function ProgressView({
 
   const visibleDeadlines = deadlines.slice(0, DEADLINE_LIMIT)
 
-  const comparison = !weekly.hasHistory
-    ? 'Completion history starts when you finish a task.'
-    : previousWeek === weekly.completedThisWeek
+  const comparison =
+    !weekly.hasHistory
+      ? null
+      : previousWeek === weekly.completedThisWeek
       ? `Same as last week (${previousWeek}).`
       : weekly.completedThisWeek > previousWeek
         ? `${weekly.completedThisWeek - previousWeek} more than last week (${previousWeek}).`
@@ -159,7 +160,9 @@ export default function ProgressView({
 
           <WeeklyChart days={weekly.days} />
 
-          <p className="weekly-compare">{comparison}</p>
+          {comparison && (
+            <p className="weekly-compare">{comparison}</p>
+          )}
 
           {weekly.undatedCompletions > 0 && (
             <p className="weekly-note">

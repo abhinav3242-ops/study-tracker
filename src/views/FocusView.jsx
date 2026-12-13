@@ -1,6 +1,6 @@
 /* ==========================================================================
    FocusView
-   Stage 08: a focus timer with task/subject targeting, persistent session
+   A focus timer with task/subject targeting, persistent session
    history and study-time statistics.
    ========================================================================== */
 

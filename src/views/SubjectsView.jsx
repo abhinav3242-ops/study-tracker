@@ -122,10 +122,7 @@ export default function SubjectsView({
         ))}
       </ul>
 
-      <p className="view-note">
-        Task counts include finished tasks. Deleting a subject keeps its tasks
-        safe by moving them to General.
-      </p>
+
 
       <SubjectFormDialog
         key={formOpen ? (editingSubject?.id ?? 'new') : 'closed'}

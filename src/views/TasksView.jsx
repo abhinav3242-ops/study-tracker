@@ -130,9 +130,6 @@ export default function TasksView({
           title="No tasks yet"
           description="Add your first task with the button above. Tasks are saved in this browser and can be edited or completed at any time."
         >
-          <p className="view-note">
-            Nothing here is sample data — the list is genuinely empty.
-          </p>
         </EmptyState>
       ) : visibleTasks.length === 0 ? (
         <EmptyState

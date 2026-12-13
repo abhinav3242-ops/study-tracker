@@ -114,11 +114,7 @@ export default function FocusTargets({ timer, tasks, subjects, onTargets }) {
               )}
             </span>
           </p>
-        ) : (
-          <p className="focus-targets__note">
-            Sessions can be recorded without a task or subject.
-          </p>
-        )}
+        ) : null}
       </div>
     </section>
   )

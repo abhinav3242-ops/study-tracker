@@ -205,14 +205,6 @@
   justify-content: center;
 }
 
-.sidebar__stage {
-  color: var(--text-muted);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
 /* Theme switch ----------------------------------------------------------- */
 .theme-switch {
   display: inline-flex;
@@ -485,16 +477,6 @@
   background-size: 12px 12px;
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
-}
-
-.view-note {
-  max-width: 58ch;
-  margin-top: var(--space-5);
-  padding-top: var(--space-4);
-  color: var(--text-muted);
-  border-top: 1px solid var(--border);
-  font-size: var(--text-xs);
-  line-height: 1.6;
 }
 
 /* Subjects --------------------------------------------------------------- */
@@ -2275,11 +2257,6 @@
   font-weight: 600;
 }
 
-.calendar-unscheduled__hint {
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-}
-
 @media (max-width: 960px) {
   .calendar-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -3107,13 +3084,6 @@
 .focus-panel__hint {
   color: var(--text-muted);
   font-size: var(--text-xs);
-}
-
-.focus-panel__empty {
-  margin-top: var(--space-3);
-  color: var(--text-muted);
-  font-size: var(--text-sm);
-  line-height: 1.5;
 }
 
 /* Session target ---------------------------------------------------------- */

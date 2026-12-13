@@ -77,7 +77,7 @@ export default function Sidebar({
           <ThemeSwitch theme={theme} setTheme={setTheme} />
         </div>
 
-        <p className="sidebar__stage">Stage 08 · Focus</p>
+
       </div>
     </aside>
   )
